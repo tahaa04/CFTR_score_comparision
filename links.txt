@@ -1,0 +1,4 @@
+https://alphamissense.hegelab.org/results
+https://evemodel.org/proteins/CFTR_HUMAN
+http://varity.varianteffect.org/
+https://www.dbnsfp.org/web-query
